@@ -2,7 +2,32 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">My Personal Website</h1>
-    <p>Welcome to my portfolio. Check out my <a asp-controller="Projects" asp-action="Index">projects</a>.</p>
+<div class="home-hero text-center">
+    <div class="hero-card">
+        <div class="hero-badge">
+            <span>I</span>
+        </div>
+        <p class="hero-eyebrow">Welcome to Ianne's Website</p>
+        <h1 class="hero-title">A refined portfolio for creative work.</h1>
+        <p class="hero-copy">A clean portfolio site with project showcases, skills, and a warm design that feels comfortable and thoughtful.</p>
+        <a class="btn btn-accent btn-lg mt-3" asp-controller="Projects" asp-action="Index">View Projects</a>
+    </div>
+</div>
+
+<div class="feature-grid my-5">
+    <div class="feature-card p-4">
+        <div class="feature-icon">✧</div>
+        <h3>About Ianne</h3>
+        <p>Driven by a passion for creating tactile digital experiences, Ianne blends craft with thoughtful design.</p>
+    </div>
+    <div class="feature-card p-4">
+        <div class="feature-icon">▣</div>
+        <h3>UI Design</h3>
+        <p>Built with modern layout principles, soft color tones, and a polished modular interface.</p>
+    </div>
+    <div class="feature-card p-4">
+        <div class="feature-icon">✦</div>
+        <h3>Project Showcase</h3>
+        <p>Display work using a clean portfolio structure and add new pieces instantly from the dashboard.</p>
+    </div>
 </div>

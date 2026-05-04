@@ -1,31 +1,306 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+:root {
+  color-scheme: light;
+  --bg: #f5f0e6;
+  --surface: #ffffff;
+  --surface-soft: #f2ece3;
+  --accent: #7fb069;
+  --accent-dark: #5f8c52;
+  --text: #2d2d2d;
+  --muted: #6a6a6a;
+  --border: rgba(111, 97, 78, 0.14);
 }
 
 html {
+  font-size: 15px;
   position: relative;
   min-height: 100%;
 }
 
 body {
-  margin-bottom: 60px;
+  margin-bottom: 70px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
+.navbar {
+  background: transparent;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.navbar-brand {
+  color: var(--accent-dark) !important;
+  font-size: 1.15rem;
+}
+
+.nav-link {
+  color: var(--muted) !important;
+  font-weight: 500;
+  padding: 0.65rem 0.85rem;
+  border-radius: 14px;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(127, 176, 105, 0.12);
+  color: var(--text) !important;
+}
+
+.content-wrapper {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.home-hero {
+  background: radial-gradient(circle at top left, rgba(255,255,255,0.95), rgba(247,240,230,0.98));
+  border-radius: 42px;
+  padding: 4rem 2rem;
+  box-shadow: 0 22px 60px rgba(104, 95, 79, 0.09);
+  margin-bottom: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-hero::before {
+  content: "";
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  top: -120px;
+  right: -120px;
+  background: rgba(127, 176, 105, 0.16);
+}
+
+.home-hero::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  bottom: -90px;
+  left: -70px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.hero-card {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg, #fdfcf8 0%, #f4ebd8 100%);
+  border: 1px solid rgba(127, 176, 105, 0.2);
+  box-shadow: 0 20px 45px rgba(127, 176, 105, 0.12);
+  font-size: 2.5rem;
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  color: var(--accent-dark);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.hero-title {
+  font-size: clamp(2.75rem, 3.8vw, 4.5rem);
+  line-height: 1.02;
+  margin-bottom: 1rem;
+}
+
+.hero-copy {
+  max-width: 740px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.btn-accent {
+  color: #fff;
+  background-color: var(--accent-dark);
+  border-color: var(--accent-dark);
+}
+
+.btn-accent:hover {
+  background-color: #5a8f57;
+  border-color: #5a8f57;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.4rem;
+}
+
+.feature-card {
+  background: var(--surface);
+  border-radius: 30px;
+  padding: 2rem;
+  box-shadow: 0 18px 50px rgba(88, 76, 58, 0.08);
+  border: 1px solid rgba(111, 97, 78, 0.08);
+}
+
+.feature-icon {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(127, 176, 105, 0.14);
+  color: var(--accent-dark);
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+.section-intro {
+  text-align: center;
+}
+
+.section-intro .eyebrow {
+  margin-bottom: 0.75rem;
+}
+
+.section-intro h1 {
+  font-size: clamp(2.2rem, 3vw, 3rem);
+  margin-bottom: 0.8rem;
+}
+
+.project-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.4rem;
+  margin-bottom: 2.5rem;
+}
+
+.link-card {
+  background: var(--surface);
+  border-radius: 30px;
+  padding: 2rem;
+  border: 1px solid rgba(111, 97, 78, 0.08);
+  box-shadow: 0 18px 50px rgba(88, 76, 58, 0.06);
+}
+
+.link-card-accent {
+  background: rgba(127, 176, 105, 0.08);
+}
+
+.link-card h3 {
+  margin-bottom: 0.75rem;
+}
+
+.link-card a {
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+.project-list .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--accent-dark);
+  margin-bottom: 0.5rem;
+}
+
+.project-card {
+  background: var(--surface);
+  border-radius: 30px;
+  padding: 1.75rem;
+  border: 1px solid rgba(111, 97, 78, 0.08);
+  box-shadow: 0 20px 50px rgba(88, 76, 58, 0.06);
+  min-height: 260px;
+}
+
+.empty-card {
+  background: rgba(255,255,255,0.82);
+  border-radius: 30px;
+  border: 1px dashed rgba(127,176,105,0.35);
+  box-shadow: 0 18px 45px rgba(88,76,58,0.05);
+}
+
+.empty-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 1rem;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: rgba(127,176,105,0.12);
+  font-size: 1.8rem;
+  color: var(--accent-dark);
+}
+
+.suggestion-card {
+  background: var(--surface);
+  border-radius: 30px;
+  padding: 2rem;
+  border: 1px solid rgba(111, 97, 78, 0.08);
+  box-shadow: 0 18px 45px rgba(88, 76, 58, 0.06);
+}
+
+.suggestion-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.suggestion-list li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid rgba(111,97,78,0.08);
+}
+
+.suggestion-list li:last-child {
+  border-bottom: none;
+}
+
+.btn-outline-accent {
+  color: var(--accent-dark);
+  border-color: rgba(127,176,105,0.42);
+}
+
+.btn-outline-accent:hover {
+  background: rgba(127,176,105,0.12);
+  border-color: var(--accent-dark);
+}
+
+footer.footer {
+  background: transparent;
+  color: var(--muted);
+  padding-top: 1.5rem;
+}
+
+footer.footer a {
+  color: var(--accent-dark);
+}
+
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+  color: var(--muted);
   text-align: end;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem rgba(255,255,255,0.8), 0 0 0 0.25rem rgba(127,176,105,0.3);
 }

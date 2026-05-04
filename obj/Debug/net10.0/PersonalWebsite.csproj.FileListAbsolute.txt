@@ -54,7 +54,6 @@ C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\rjsmcshtm
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\scopedcss\bundle\PersonalWebsite.styles.css
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\scopedcss\projectbundle\PersonalWebsite.bundle.scp.css
-C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\compressed\7a1vpvlrxj-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\compressed\zs8t1sxexu-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\compressed\eangd401h7-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\compressed\wgo5l81uq7-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -129,3 +128,4 @@ C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\refint\Pe
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\PersonalWebsite.pdb
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\PersonalWebsite.genruntimeconfig.cache
 C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\ref\PersonalWebsite.dll
+C:\Users\admin\Downloads\Acitivity 5\PersonalWebsite\obj\Debug\net10.0\compressed\7a1vpvlrxj-{0}-x2ow9acn6o-x2ow9acn6o.gz

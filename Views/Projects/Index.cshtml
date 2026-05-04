@@ -1,48 +1,77 @@
 @model IEnumerable<PersonalWebsite.Models.Project>
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "Projects";
 }
 
-<h1>Index</h1>
+<div class="section-intro text-center mb-5">
+    <p class="eyebrow">Projects & About</p>
+    <h1 class="display-5 fw-bold">A gentle project hub for Ianne's work.</h1>
+    <p class="text-muted mx-auto" style="max-width:650px;">Browse the studio overview, manage portfolio items, and keep contact details ready for future clients.</p>
+</div>
 
-<p>
-    <a asp-action="Create">Create New</a>
-</p>
+<div class="project-links mb-5">
+    <div class="link-card">
+        <h3>About Ianne</h3>
+        <p>The creator behind the design, blending mindful expression and clean layout choices.</p>
+        <a asp-controller="Home" asp-action="Index">See the home studio</a>
+    </div>
+    <div class="link-card link-card-accent">
+        <h3>Projects</h3>
+        <p>Active portfolio pieces and creative notes appear here as projects are added.</p>
+        <a asp-action="Create">Create a new project</a>
+    </div>
+    <div class="link-card">
+        <h3>Contact</h3>
+        <p>Build a future section for direct inquiries, socials, and studio booking details.</p>
+        <span class="text-muted">Coming soon</span>
+    </div>
+</div>
 
-<table class="table">
-    <thead>
-        <tr>
-            <th>
-                @Html.DisplayNameFor(model => model.Title)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Description)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.ImageUrl)
-            </th>
-            <th></th>
-        </tr>
-    </thead>
-    <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.Title)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Description)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.ImageUrl)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
-            </td>
-        </tr>
-}
-    </tbody>
-</table>
+<div class="project-list mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-column flex-md-row gap-3">
+        <div>
+            <p class="eyebrow mb-1">Active Projects</p>
+            <h2 class="h4">Current work in progress</h2>
+        </div>
+        <a class="btn btn-outline-accent" asp-action="Create">Create New Project</a>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="empty-card p-5 text-center">
+            <div class="empty-icon">✦</div>
+            <p class="mb-2">No project entries are available yet.</p>
+            <p class="text-muted">Add one to show your portfolio work and bring this sketchbook to life.</p>
+        </div>
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card p-4 h-100">
+                        <h4>@item.Title</h4>
+                        <p>@item.Description</p>
+                        <p class="text-muted small">Image URL: @item.ImageUrl</p>
+                        <div class="mt-4 d-flex gap-2 flex-wrap">
+                            <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-primary">Details</a>
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">Edit</a>
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+<div class="suggestion-card p-4 rounded-4">
+    <h3>Suggested additions</h3>
+    <ul class="suggestion-list">
+        <li>Artistic portfolio gallery</li>
+        <li>Daily journal entries</li>
+        <li>Digital studio log</li>
+    </ul>
+</div>
